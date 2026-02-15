@@ -1,0 +1,5 @@
+{
+  "name": "GTMStack Route Planner",
+  "description": "A dynamic route planning visualization with simulated data processing, waypoint animations, and live metrics tracking.",
+  "requestFramePermissions": []
+}
